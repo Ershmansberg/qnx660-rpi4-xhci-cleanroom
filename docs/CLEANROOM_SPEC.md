@@ -16,7 +16,7 @@ Target artifacts (new clean-room tree, suggested paths under `QNX660_RPI4\cleanr
 - `pcie66.c` — BCM2711 PCIe RC + VL805 bring-up utility;
 - optional `usbtest.c` — libusbdi test client.
 
-Do not include QNX SDK binaries/libraries/headers, Raspberry Pi firmware, SenseShield/EL5 SDK code/data, SSH keys, dongle serials/certificates, or logs in the repository.
+Do not include QNX SDK binaries/libraries/headers, Raspberry Pi firmware, third-party SDK code/data, SSH keys, dongle serials/certificates, or logs in the repository.
 
 ---
 
@@ -349,4 +349,4 @@ Built from clean-room sources only and tested on RP4 QNX 6.6 image:
 4. Control transfers complete (descriptor/string requests), bulk test: OUT 64 completes with actual 64; short IN packet returns actual 14; timeout/abort/recovery works without hanging.
 5. Physical unplug/replug of a key produces hub interrupt completion, `ep_disable`, disable device, re-enumeration and device reappears in `usb -v`.
 6. Helper sleeps in WFI when idle (no busy loop); xHCI IRQ on GIC ID175 and HCD SGI15 wake it.
-7. No QNX SDK files, binaries, headers, EL5 SDK/test data/keys/logs in clean repository; only clean-room source/spec/build scripts.
+7. No QNX SDK files, binaries, headers, third-party SDK/test data/keys/logs in clean repository; only clean-room source/spec/build scripts.
