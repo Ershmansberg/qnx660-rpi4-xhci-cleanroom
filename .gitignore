@@ -1,0 +1,5 @@
+out/
+logs/
+*.o
+*.elf
+*.bin
